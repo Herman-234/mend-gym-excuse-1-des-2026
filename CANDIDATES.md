@@ -7,7 +7,7 @@ vivid detail, sounds like a real person, fits in one breath.
 ## Candidate 1 (PICKED)
 > My smartwatch just congratulated me on hitting my step goal — turns out the walk from the couch to the fridge counts.
 
-118 characters.
+117 characters.
 
 ## Candidate 2
 > I was halfway to the gym when my GPS rerouted me home, because even the satellites know I can't survive leg day.
